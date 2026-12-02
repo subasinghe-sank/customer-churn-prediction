@@ -24,4 +24,10 @@ An end-to-end machine learning workflow predicting customer attrition across **5
 ## How to Run
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/customer-churn-prediction.git](https://github.com/YOUR_USERNAME/customer-churn-prediction.git)
+   git clone [https://github.com/subasinghe-sank/customer-churn-prediction.git](https://github.com/subasinghe-sank/customer-churn-prediction.git)
+   ```
+2. Install dependencies:
+   ```bash
+   pip install pandas numpy scikit-learn xgboost tensorflow matplotlib seaborn
+   ```
+3. Open and run the `.ipynb` notebook in Jupyter Notebook or Google Colab.
